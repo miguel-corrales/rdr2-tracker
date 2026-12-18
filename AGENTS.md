@@ -1,7 +1,7 @@
 # Instrucciones del proyecto RDR2 Tracker
 
 - Aplicación estática en español para PC y móvil, publicada mediante GitHub Pages.
-- Progreso actual autorizado: inicio del capítulo 3. No revelar acontecimientos, personajes, misiones ni desbloqueos posteriores. Ampliar el límite únicamente cuando el usuario indique que ha avanzado.
+- Progreso actual autorizado: inicio del capítulo 4. No revelar acontecimientos, personajes, misiones ni desbloqueos posteriores. Ampliar el límite únicamente cuando el usuario indique que ha avanzado.
 - Priorizar mejoras funcionales: zurrones, monturas, amuletos y talismanes. No añadir decoración ni ropa puramente estética salvo petición expresa.
 - Registrar únicamente materiales perfectos cuando sean necesarios para fabricación. Mantener el buscador, destinos recomendados, contadores, mapas y colecciones.
 - Colecciones actualmente solicitadas: grabados rupestres, peces legendarios, solicitudes de plantas y cromos de cigarrillos. No incorporar otras colecciones sin autorización.
